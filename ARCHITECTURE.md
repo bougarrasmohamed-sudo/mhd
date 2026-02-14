@@ -1,0 +1,1 @@
+\n```mermaid\n    graph TD\n    A[User] --> B[Web Interface]\n    B --> C[Application Server]\n    C --> D[Database]\n    C --> E[External API]\n    A --> F[Mobile App]\n```
